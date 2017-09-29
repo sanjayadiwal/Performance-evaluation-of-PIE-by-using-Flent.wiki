@@ -6,9 +6,9 @@
 ### Week 2 (25/09/2017 - 01/10/2017)
 > * Started reading papers about PIE
 > > * References : 
-* * * * https://dl.acm.org/citation.cfm?id=2915385
-* * * * https://tools.ietf.org/html/rfc8033
-* * * * http://www.ikr.uni-stuttgart.de/Content/Publications/Archive/Wa_EUNICE_14_40255.pdf
-* * * * https://www.nsnam.org/workshops/wns3-2016/Implementation-and-Evaluation-of-PIE-algorithm-in-ns-3.pdf
-* * * * http://www.bobbriscoe.net/projects/latency/piervw_tr.pdf
+> > > * https://dl.acm.org/citation.cfm?id=2915385
+> > > * https://tools.ietf.org/html/rfc8033
+> > > * http://www.ikr.uni-stuttgart.de/Content/Publications/Archive/Wa_EUNICE_14_40255.pdf
+> > > * https://www.nsnam.org/workshops/wns3-2016/Implementation-and-Evaluation-of-PIE-algorithm-in-ns-3.pdf
+> > > * http://www.bobbriscoe.net/projects/latency/piervw_tr.pdf
 
