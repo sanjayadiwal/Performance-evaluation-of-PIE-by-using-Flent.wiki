@@ -11,4 +11,9 @@
 > > > * http://www.ikr.uni-stuttgart.de/Content/Publications/Archive/Wa_EUNICE_14_40255.pdf
 > > > * https://www.nsnam.org/workshops/wns3-2016/Implementation-and-Evaluation-of-PIE-algorithm-in-ns-3.pdf
 > > > * http://www.bobbriscoe.net/projects/latency/piervw_tr.pdf
+### Week 3 (02/10/2017 - 08/10/2017)
+> * Started Reading About FLENT
+> > * References : 
+> > > * https://flent.org/flent-the-flexible-network-tester.pdf
+> > > * https://flent.org/contents.html
 
