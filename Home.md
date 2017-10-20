@@ -17,4 +17,7 @@
 > > > * https://flent.org/flent-the-flexible-network-tester.pdf
 > > > * https://flent.org/contents.html
 > > > * https://github.com/tohojo/flent
-
+### Week 4 (09/10/2017 - 15/10/2017)
+> * Network Topology Created with two system and a Router.
+> * Test-Bed Setup Created.
+> > * Client System Installed and Configured.
