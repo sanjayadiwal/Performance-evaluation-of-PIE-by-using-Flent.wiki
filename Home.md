@@ -20,4 +20,10 @@
 ### Week 4 (09/10/2017 - 15/10/2017)
 > * Network Topology Created with two system and a Router.
 > * Test-Bed Setup Created.
-> > * Client System Installed and Configured.
+> > * Client System VM Installed and Configured.
+### Week 5 (16/10/2017 - 22/10/2017)
+> * Test-Bed Setup (Continue...)
+> > * Server System VM Installed and Configured.
+> > * Router VM Installed and Configured.
+> > * Network Configured in Client, Server and Router
+
