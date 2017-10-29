@@ -26,4 +26,8 @@
 > > * Server System VM Installed and Configured.
 > > * Router VM Installed and Configured.
 > > * Network Configured in Client, Server and Router
+### Week 6 (23/10/2017 - 29/10/2017)
+> * Test-Bed Setup (Continue....)
+> > * Installed FLENT on Server VM
+> > * Installed FLENT on Client VM
 
