@@ -30,4 +30,10 @@
 > * Test-Bed Setup (Continue....)
 > > * Installed FLENT on Server VM
 > > * Installed FLENT on Client VM
-
+### Week 7 (30/10/2017 - 5/11/2017)
+> * Testing done using FLENT commands
+> * Created Physical TestBed setup
+### Week 8 (6/11/2017 - 11/11/2017)
+> * Testing done on Physical Test-Bed setup using FLENT
+> * Shown result to Sachin Sir
+> * Testing done using modified PIE parameters
