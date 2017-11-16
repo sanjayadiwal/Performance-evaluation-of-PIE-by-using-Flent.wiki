@@ -38,4 +38,4 @@
 > * Shown result to Sachin Sir
 > * Testing done using modified PIE parameters
 > * Results discussed with Sachin Sir 
-> * Report Created and Send to Mohir Sir for review.
+> * Report Created and Send to Mohit Sir for review.
